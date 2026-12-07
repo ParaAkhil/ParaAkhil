@@ -1,16 +1,83 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/stack-banner.svg" width="100%" alt="Animated cross-section of an HBM4-on-GPU 3D stack: heat sink, GPU die, HBM stacks with TSVs, interposer and substrate"/>
+</p>
 
-<!--
-**ParaAkhil/ParaAkhil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF6B35&center=true&vCenter=true&width=760&lines=Cooling-aware+co-design+of+3D+HBM4-on-GPU+stacks;Thermal+%E2%80%A2+Signal+Integrity+%E2%80%A2+Power+Integrity+%E2%80%A2+Packaging;M.Tech+ICMP+%40+IIT+Hyderabad" alt="Typing intro"/>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://github.com/ParaAkhil?tab=repositories"><img src="https://img.shields.io/badge/Projects-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
+  <img src="https://komarev.com/ghpvc/?username=ParaAkhil&style=for-the-badge&color=ff6b35&label=PROFILE+VIEWS" alt="Profile views"/>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧱 The stack-up
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/thermal.svg" width="100%" alt="Animated junction-temperature heat map"/>
+
+**🔥 Thermal:** Icepak CFD, junction-temperature budgeting and thermal-gradient-aware design for 3D stacks.
+</td>
+<td width="50%" valign="top">
+<img src="assets/pam4-eye.svg" width="100%" alt="PAM4 eye diagram"/>
+
+**📡 Signal Integrity:** PCIe 6.0-class PAM4 channels, S-parameters, insertion and return loss, and eye analysis in HFSS and SIwave.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/pdn-impedance.svg" width="100%" alt="PDN impedance vs frequency under target impedance"/>
+
+**⚡ Power Integrity:** PDN impedance against Z<sub>target</sub>, decap optimisation and IR drop.
+</td>
+<td width="50%" valign="top">
+<img src="assets/tsv-cross-section.svg" width="100%" alt="TSV cross-section with current pulses"/>
+
+**📦 Packaging:** TSV fabrication (DRIE, liner, Cu fill), 3D stacking and co-packaged optics.
+</td>
+</tr>
+</table>
+
+---
+
+## 🔬 What I'm working on
+
+- **M.Tech thesis:** cooling-aware electrical co-design of 3D HBM4-on-GPU stacked memory systems
+- **SI/PI portfolio:** a PCIe 6.0-class PAM4 channel and PDN taken from layout to simulation
+- **TSV fabrication:** checking how thermal gradients cause signal skew, using cleanroom-built test structures
+- **800G optical networking:** co-packaged optics, a Ge-on-Si photodetector and Icepak cooling
+
+---
+
+## 🛠️ Toolchain
+
+<p>
+  <img src="https://img.shields.io/badge/Ansys_HFSS-FFB71B?style=for-the-badge" alt="Ansys HFSS"/>
+  <img src="https://img.shields.io/badge/Ansys_SIwave-3FA9F5?style=for-the-badge" alt="Ansys SIwave"/>
+  <img src="https://img.shields.io/badge/Ansys_Icepak-FF6B35?style=for-the-badge" alt="Ansys Icepak"/>
+  <img src="https://img.shields.io/badge/PyAEDT-3DDC84?style=for-the-badge&logo=python&logoColor=black" alt="PyAEDT"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Altium_Designer-A5915F?style=for-the-badge&logo=altiumdesigner&logoColor=white" alt="Altium Designer"/>
+  <img src="https://img.shields.io/badge/Cleanroom_Fab-B57BFF?style=for-the-badge" alt="Cleanroom fabrication"/>
+</p>
+
+---
+
+## 📊 Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ParaAkhil&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff6b35&icon_color=3fa9f5&text_color=c9d1d9" height="165" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParaAkhil&layout=compact&hide_border=true&bg_color=0d1117&title_color=3ddc84&text_color=c9d1d9" height="165" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ParaAkhil&bg_color=0d1117&color=c9d1d9&line=ff6b35&point=3fa9f5&area=true&area_color=ff6b35&hide_border=true" width="100%" alt="Contribution activity graph"/>
+</p>
+
+---
+
+<p align="center"><i>Moving heat out · keeping signals clean · holding the rails steady</i></p>
