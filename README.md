@@ -23,9 +23,9 @@
 **🔥 Thermal:** Icepak CFD, junction-temperature budgeting and thermal-gradient-aware design for 3D stacks.
 </td>
 <td width="50%" valign="top">
-<img src="assets/pam4-eye.svg" width="100%" alt="PAM4 eye diagram"/>
+<img src="assets/si-eye-skew.svg" width="100%" alt="NRZ eye at 45 °C vs 95 °C and thermal-gradient TSV skew timing"/>
 
-**📡 Signal Integrity:** PCIe 6.0-class PAM4 channels, S-parameters, insertion and return loss, and eye analysis in HFSS and SIwave.
+**📡 Signal Integrity:** how heat closes the eye in 3D HBM stacks, and thermal-gradient skew across TSVs. S-parameters, insertion and return loss, and eye analysis in HFSS and SIwave.
 </td>
 </tr>
 <tr>
