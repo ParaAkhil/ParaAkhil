@@ -23,9 +23,9 @@
 **🔥 Thermal:** Icepak CFD, junction-temperature budgeting and thermal-gradient-aware design for 3D stacks.
 </td>
 <td width="50%" valign="top">
-<img src="assets/si-eye-skew.svg" width="100%" alt="NRZ eye at 45 °C vs 95 °C and thermal-gradient TSV skew timing"/>
+<img src="assets/si-card.svg" width="100%" alt="Animated NRZ eye closing as the 3D stack heats from 45 °C to 95 °C, then reopening"/>
 
-**📡 Signal Integrity:** how heat closes the eye in 3D HBM stacks, and thermal-gradient skew across TSVs. S-parameters, insertion and return loss, and eye analysis in HFSS and SIwave.
+**📡 Signal Integrity:** how heat closes the eye in 3D HBM stacks. S-parameters, insertion and return loss, and eye analysis in HFSS and SIwave.
 </td>
 </tr>
 <tr>
