@@ -32,7 +32,7 @@
 <td width="50%" valign="top">
 <img src="assets/pdn-impedance.svg" width="100%" alt="PDN impedance vs frequency under target impedance"/>
 
-**⚡ Power Integrity:** PDN impedance against Z<sub>target</sub>, decap optimisation and IR drop.
+**⚡ Power Integrity:** PDN impedance against Z<sub>target</sub> with series and anti-resonances, VDD droop, ground bounce, decap optimisation and IR drop.
 </td>
 <td width="50%" valign="top">
 <img src="assets/tsv-cross-section.svg" width="100%" alt="TSV cross-section with current pulses"/>
