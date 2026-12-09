@@ -23,7 +23,7 @@
 **🔥 Thermal:** Icepak CFD, junction-temperature budgeting and thermal-gradient-aware design for 3D stacks.
 </td>
 <td width="50%" valign="top">
-<img src="assets/si-card.svg" width="100%" alt="Animated NRZ eye closing as the 3D stack heats, and four data lanes lagging by different amounts so fixed clock samples slip onto wrong bits"/>
+<img src="assets/si-skew-card.svg" width="100%" alt="Animated NRZ eye closing as the 3D stack heats, and four data lanes lagging by different amounts so fixed clock samples slip onto wrong bits"/>
 
 **📡 Signal Integrity:** how heat closes the eye in 3D HBM stacks, and how lane-to-lane thermal lag pushes samples onto the wrong bits. S-parameters, insertion and return loss, and eye analysis in HFSS and SIwave.
 </td>
