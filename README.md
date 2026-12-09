@@ -18,9 +18,9 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/thermal.svg" width="100%" alt="Animated junction-temperature heat map"/>
+<img src="assets/thermal-cooling-v1.svg" width="100%" alt="Side view of an HBM-on-GPU stack: two GPU hotspots flare at different times; liquid cooling switches on and the stack cools from the cold plate down, with Tmax and TGI falling"/>
 
-**🔥 Thermal:** Icepak CFD, junction-temperature budgeting and thermal-gradient-aware design for 3D stacks.
+**🔥 Thermal:** liquid cooling of 3D HBM-on-GPU stacks: hotspots, thermal gradients (TGI) and how cooling reshapes them. Icepak CFD and PyAEDT.
 </td>
 <td width="50%" valign="top">
 <img src="assets/si-skew-card-v3.svg" width="100%" alt="Animated NRZ eye closing as the 3D stack heats, and four data lanes lagging by different amounts so fixed clock samples slip onto wrong bits"/>
