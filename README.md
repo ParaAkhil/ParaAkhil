@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF6B35&center=true&vCenter=true&width=760&lines=Cooling-aware+co-design+of+3D+HBM4-on-GPU+stacks;Thermal+%E2%80%A2+Signal+Integrity+%E2%80%A2+Power+Integrity+%E2%80%A2+Packaging;M.Tech+ICMP+%40+IIT+Hyderabad" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF6B35&center=true&vCenter=true&width=760&lines=Cooling-aware+co-design+of+3D+HBM4-on-GPU+stacks;Thermal+%E2%80%A2+Signal+Integrity+%E2%80%A2+Power+Integrity+%E2%80%A2+Fabrication;M.Tech+ICMP+%40+IIT+Hyderabad" alt="Typing intro"/>
 </p>
 
 <p align="center">
@@ -35,9 +35,9 @@
 **⚡ Power Integrity:** PDN impedance against Z<sub>target</sub> with series and anti-resonances, VDD droop and ground bounce.
 </td>
 <td width="50%" valign="top">
-<img src="assets/tsv-cross-section.svg" width="100%" alt="TSV cross-section with current pulses"/>
+<img src="assets/fab-tsv-v1.svg" width="100%" alt="Animated TSV process flow: lithography, DRIE Bosch etch, liner, Cu seed, electroplating, CMP and backside reveal"/>
 
-**📦 Packaging:** TSV fabrication (DRIE, liner, Cu fill), 3D stacking and co-packaged optics.
+**🏭 Fabrication:** hands-on TSV fabrication in the cleanroom: lithography, DRIE Bosch etch, liner, Cu fill, CMP and backside reveal.
 </td>
 </tr>
 </table>
