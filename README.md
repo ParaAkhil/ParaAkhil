@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/stack-banner.svg" width="100%" alt="Animated cross-section of an HBM4-on-GPU 3D stack: heat sink, GPU die, HBM stacks with TSVs, interposer and substrate"/>
+  <img src="assets/banner-iso-v1.svg" width="100%" alt="Isometric 3D HBM4-on-GPU stack with liquid-cooled cold plate; thermal, signal integrity, power integrity and fabrication light up in turn"/>
 </p>
 
 <p align="center">
