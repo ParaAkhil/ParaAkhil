@@ -47,9 +47,7 @@
 ## 🔬 What I'm working on
 
 - **M.Tech thesis:** cooling-aware electrical co-design of 3D HBM4-on-GPU stacked memory systems
-- **SI/PI portfolio:** a PCIe 6.0-class PAM4 channel and PDN taken from layout to simulation
-- **TSV fabrication:** checking how thermal gradients cause signal skew, using cleanroom-built test structures
-- **800G optical networking:** co-packaged optics, a Ge-on-Si photodetector and Icepak cooling
+- **TSV fabrication (supports the thesis):** cleanroom-built TSV test structures to measure how thermal gradients cause signal skew
 
 ---
 
