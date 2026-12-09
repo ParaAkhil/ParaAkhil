@@ -3,12 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF6B35&center=true&vCenter=true&width=760&lines=Cooling-aware+co-design+of+3D+HBM4-on-GPU+stacks;Thermal+%E2%80%A2+Signal+Integrity+%E2%80%A2+Power+Integrity+%E2%80%A2+Fabrication;M.Tech+ICMP+%40+IIT+Hyderabad" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF6B35&center=true&vCenter=true&width=760&lines=Chiplets+%26+3D+Heterogeneous+Integration;HBM+%26+Die-to-Die+Interconnects;Electro-Thermal+Co-Design;Signal+%26+Power+Integrity;Liquid+Cooling+for+AI+Hardware;TSV+Fabrication+%26+Process+Development" alt="Typing intro"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/ParaAkhil?tab=repositories"><img src="https://img.shields.io/badge/Projects-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
-  <img src="https://komarev.com/ghpvc/?username=ParaAkhil&style=for-the-badge&color=ff6b35&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
 ---
