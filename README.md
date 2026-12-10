@@ -64,17 +64,4 @@
 
 ---
 
-## 📊 Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ParaAkhil&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff6b35&icon_color=3fa9f5&text_color=c9d1d9" height="165" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParaAkhil&layout=compact&hide_border=true&bg_color=0d1117&title_color=3ddc84&text_color=c9d1d9" height="165" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ParaAkhil&bg_color=0d1117&color=c9d1d9&line=ff6b35&point=3fa9f5&area=true&area_color=ff6b35&hide_border=true" width="100%" alt="Contribution activity graph"/>
-</p>
-
----
-
 <p align="center"><i>Moving heat out · keeping signals clean · holding the rails steady</i></p>
