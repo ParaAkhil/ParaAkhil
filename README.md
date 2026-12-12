@@ -45,8 +45,19 @@
 
 ## 🔬 What I'm working on
 
-- **M.Tech thesis:** cooling-aware electrical co-design of 3D HBM4-on-GPU stacked memory systems
+- **[M.Tech thesis](https://github.com/ParaAkhil/HBM4-GPU-Cooling-Aware-Codesign):** cooling-aware electrical co-design of 3D HBM4-on-GPU stacked memory systems
 - **TSV fabrication (supports the thesis):** cleanroom-built TSV test structures to measure how thermal gradients cause signal skew
+
+---
+
+## 📂 Projects
+
+| Project | What I did | Tools |
+|---|---|---|
+| [**Co-Packaged Optics for 800G Networking: NVIDIA Quantum-X800 Q3450-LD**](https://github.com/ParaAkhil/CPO-800G-Networking-Q3450LD) | Ge-on-Si photodetector at 1550 nm; liquid-cooled ASIC cold-plate study (inlet limit, channel width, counter-flow) | Icepak · Lumerical FDTD · CHARGE |
+| [**Thermal & Voiding Analysis of Large-Size FCBGA Packages**](https://github.com/ParaAkhil/FCBGA-Thermal-Voiding-Analysis) | TIM BLT, conductivity, power, airflow and coverage sweeps; random TIM voids generated in MATLAB and simulated for hot spots | Icepak · MATLAB · SolidWorks |
+| [**Power Performance Thermal Management on Chip**](https://github.com/ParaAkhil/Power-Performance-Thermal-Management-on-Chip) | Worst-case junction temperature of a passively cooled package; optimum graphene TIM coverage | Icepak |
+| [**High-Speed PCB Signal Integrity Analysis**](https://github.com/ParaAkhil/High-Speed-PCB-SI-Analysis) | Single-ended, coupled and differential lines: impedance, insertion/return loss, NEXT/FEXT | SIwave |
 
 ---
 
